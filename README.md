@@ -40,7 +40,7 @@ diabetes-prediction-webapp/
 ## ⚙️ Installation & Setup
 
 1. Clone the repository
-   git clone https://github.com/your-username/diabetes-prediction-webapp.git
+   git clone https://github.com/ankitasingla27/diabetes-prediction-webapp.git
    cd diabetes-prediction-webapp
    
 2. Install dependencies
@@ -56,12 +56,12 @@ http://127.0.0.1:5000
 
  🧩 Requirements
 
-Flask
-joblib
-pandas
-numpy
-scikit-learn
-gunicorn
+Language: Python 3.x
+Web Framework: Flask
+Frontend: HTML5, Bootstrap
+ML: scikit-learn, pandas, numpy
+Model Persistence: joblib
+
 ---
 
  💡 About
