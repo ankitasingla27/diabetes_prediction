@@ -1,4 +1,5 @@
 🩺 Diabetes Prediction Web App
+
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
 ![Flask](https://img.shields.io/badge/Flask-Web%20App-black)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange)
@@ -24,6 +25,7 @@ This project uses multiple trained ML models to make accurate predictions throug
 
 🗂️ Project Structure
 
+```text
 diabetes-prediction-webapp/
 ├── app.py                     # Flask application entry point
 ├── train_model.py             # Script to train and save ML models
@@ -37,8 +39,12 @@ diabetes-prediction-webapp/
 ├── templates/
 │   └── index.html             # Web page (user input form)
 └── README.md                  # Project documentation
-
+```
 ---
+## DEMO:
+
+<img width="1606" height="687" alt="Screenshot 2026-07-13 222709" src="https://github.com/user-attachments/assets/a3abb175-7bcb-4916-a0ee-816664a7c723" />
+
 
 ## ⚙️ Installation & Setup
 
@@ -58,12 +64,36 @@ http://127.0.0.1:5000
 ---
 
  🧩 Requirements
-
+```text
 Language: Python 3.x
 Web Framework: Flask
 Frontend: HTML5, Bootstrap
 ML: scikit-learn, pandas, numpy
 Model Persistence: joblib
+```
+## 🔮 Future Improvements
+
+- Probability-based prediction with confidence scores
+- Model performance comparison dashboard
+- Data visualization for user inputs
+- User authentication and prediction history
+- Docker containerization
+- Cloud deployment with CI/CD
+- Integration with medical APIs
+- Explainable AI using SHAP or LIME
+
+---
+## 📌 Applications
+
+This project demonstrates concepts that are widely used in:
+
+- Clinical decision support systems
+- Healthcare analytics
+- Predictive healthcare applications
+- Medical data science
+- AI-assisted diagnosis
+
+> **Note:** This application is intended for educational and demonstration purposes only. It is **not** a substitute for professional medical advice or clinical diagnosis.
 
 ---
 
@@ -78,5 +108,4 @@ It demonstrates how predictive models can assist early diagnosis using accessibl
 
 Ankita Singla
 📍 Developer | AI & Robotics Enthusiast
-
 ```
