@@ -1,4 +1,7 @@
- 🩺 Diabetes Prediction Web App
+🩺 Diabetes Prediction Web App
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Flask](https://img.shields.io/badge/Flask-Web%20App-black)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange)
 
 A Flask-based machine learning web app that predicts diabetes risk from user health data in real time.  
 This project uses multiple trained ML models to make accurate predictions through a clean, user-friendly interface.
